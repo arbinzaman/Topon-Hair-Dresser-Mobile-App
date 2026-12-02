@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Topon Hair Admin",
+    "slug": "topon-hair-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#141413",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.toponhair.admin"
+    },
+    "android": {
+      "package": "com.toponhair.admin",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#141413",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#141413",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ]
+    ]
+  }
+}
